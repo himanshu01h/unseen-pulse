@@ -25,7 +25,7 @@ These changes make every playthrough unique and unpredictable.
 
 ## Blockchain Integration
 
-Unseen Pulse integrates blockchain technology through the **Avalanche network** to create persistent and verifiable world history.
+Unseen Pulse integrates blockchain technology through the **Avalanche network** to create persistent and a verifiable world history.
 
 Key on-chain features:
 
